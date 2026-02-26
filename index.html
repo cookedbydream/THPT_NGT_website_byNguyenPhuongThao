@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trường THPT Nguyễn Gia Thiều - Hà Nội</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #b22222;
+            --secondary-color: #ffd700;
+            --dark-color: #2c3e50;
+            --light-bg: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1546410531-bb4caa1b424d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1351&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            background: var(--primary-color);
+            padding: 5px 20px;
+            border-radius: 20px;
+        }
+
+        /* Sections */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            display: inline-block;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* History */
+        #history {
+            background: white;
+            padding: 60px 0;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 50px 5% 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bottom-bar {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            NGUYỄN GIA THIỀU
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Giới thiệu</a></li>
+            <li><a href="#achievements">Thành tích</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>THPT NGUYỄN GIA THIỀU</h1>
+        <p>Sáng tạo - Trách nhiệm - Nhân văn</p>
+    </section>
+
+    <div class="container" id="about">
+        <div class="section-title">
+            <h2>Về Ngôi Trường Này</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-history"></i>
+                <h3>Bề dày lịch sử</h3>
+                <p>Thành lập từ năm 1950, trường là một trong những cơ sở giáo dục trung học phổ thông có truyền thống lâu đời nhất tại Hà Nội.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-medal"></i>
+                <h3>Chuẩn Quốc Gia</h3>
+                <p>Được công nhận là trường chuẩn Quốc gia với cơ sở vật chất hiện đại, đáp ứng mọi nhu cầu học tập và sáng tạo.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h3>Đội ngũ xuất sắc</h3>
+                <p>Nơi hội tụ của những thầy cô tâm huyết, trình độ chuyên môn cao và các thế hệ học sinh đầy năng động.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="history" style="background-color: #fff; padding: 50px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Truyền Thống & Sự Nghiệp</h2>
+            </div>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto; line-height: 1.8; font-size: 1.1rem;">
+                Trong suốt hơn 70 năm qua, trường THPT Nguyễn Gia Thiều đã vinh dự đón nhận Huân chương Lao động hạng Nhất. Đây là cái nôi đào tạo ra nhiều nhân vật kiệt xuất, đóng góp lớn cho sự phát triển của Thủ đô và Đất nước. Học sinh NGT không chỉ học giỏi mà còn nổi tiếng với các hoạt động văn nghệ, thể thao sôi nổi.
+            </p>
+        </div>
+    </section>
+
+    <div class="container" id="achievements">
+        <div class="section-title">
+            <h2>Thành Tựu Nổi Bật</h2>
+        </div>
+        <div class="grid">
+            <div class="card" style="text-align: center;">
+                <h2 style="font-size: 3rem; color: var(--primary-color);">100%</h2>
+                <p>Đỗ tốt nghiệp THPT</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h2 style="font-size: 3rem; color: var(--primary-color);">Top 5</h2>
+                <p>Trường có điểm đầu vào cao nhất Hà Nội</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h2 style="font-size: 3rem; color: var(--primary-color);">75+</h2>
+                <p>Năm xây dựng và phát triển</p>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Về NGT</h3>
+                <p>Trường THPT Nguyễn Gia Thiều không chỉ là nơi truyền thụ kiến thức mà còn là ngôi nhà thứ hai của bao thế hệ học trò.</p>
+            </div>
+            <div class="footer-section contact-info">
+                <h3>Liên hệ</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 27 ngõ 298 Ngọc Lâm, Long Biên, HN</p>
+                <p><i class="fas fa-phone"></i> (024) 3827 1444</p>
+                <p><i class="fas fa-envelope"></i> c3nguyengiathieu@hanoiedu.vn</p>
+            </div>
+            <div class="footer-section">
+                <h3>Mạng xã hội</h3>
+                <p>Theo dõi trường qua các kênh truyền thông chính thức để cập nhật tin tức mới nhất.</p>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2026 Website THPT Nguyễn Gia Thiều. Thiết kế bởi Gemini AI.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
